@@ -4,11 +4,19 @@
 
 E-Commerce IQ is a practical Machine Learning project built using the Brazilian E-Commerce (Olist) dataset. The goal is to apply Machine Learning concepts to real-world e-commerce problems through data analysis, predictive modelling and customer intelligence.
 
-## 📊 Dataset
+## 📊 Dataset Structure & Relationships
 
-**Brazilian E-Commerce Public Dataset by Olist**
-
+E-Commerce IQ uses the Brazilian E-Commerce Public Dataset by Olist.
 [Download from Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+
+The dataset consists of nine CSV files containing information
+about customers, orders, products, sellers, payments, reviews,
+and geographical locations.
+
+The following diagram illustrates how these datasets are
+connected through their primary and foreign keys.
+
+<img width="1580" height="896" alt="image" src="https://github.com/user-attachments/assets/bb46e9c2-975b-46d3-8994-e3cd0e7f8388" />
 
 ## 🚀 Features & Roadmap
 
